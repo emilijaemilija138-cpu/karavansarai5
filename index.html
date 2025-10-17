@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KaravanSarai – Šeimos Restoranas</title>
+  <meta name="theme-color" content="#c7922b" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div class="brand"><img src='assets/logo.png' alt='KaravanSarai logotipas' style='height:56px;width:auto'/><strong>KaravanSarai</strong></div>
+      <nav>
+        <a href="#meniu">Meniu</a>
+        <a href="#atsiliepimai">Atsiliepimai</a>
+        <a href="#vietos">Vietos</a>
+        <a href="#kontaktai">Kontaktai</a>
+      </nav>
+    </div>
+    <div class="callbar">
+      <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+        <span>⭐ <strong>5.0</strong> • <strong>6 278+</strong> (demonstruojama)</span>
+        <div><a class="btn" href="tel:+37060913472">Vilkų g. 20</a> <a class="btn" href="tel:+37064825505">Romainiai</a></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="smoke"></div><div class="smoke2"></div>
+      <div class="wrap"><h1>Autentiški Centrinės Azijos skoniai</h1></div>
+      <div class="ribbon" aria-hidden="true"></div>
+    </section>
+
+    <section id="meniu">
+      <div class="wrap">
+        <h2>Meniu</h2>
+        <div class="controls">
+          <input id="q" placeholder="Paieška patiekaluose…">
+          <select id="cat"><option value="">Visos kategorijos</option></select>
+          <select id="sort"><option value="">Rikiuoti</option><option value="asc">Kaina ↑</option><option value="desc">Kaina ↓</option></select>
+        </div>
+        <div id="menuGrid" class="grid" style="margin-top:14px"></div>
+      </div>
+    </section>
+
+    <section id="atsiliepimai">
+      <div class="wrap">
+        <h2>Atsiliepimai</h2>
+        <div class="card">
+          <div class="rating-wrap">
+            <div>
+              <div class="big-rating" id="avgScore">5.0</div>
+              <div class="stars" id="avgStars"></div>
+              <div class="muted"><span id="count">0</span> atsiliepimų</div>
+            </div>
+            <div style="display:grid;gap:6px">
+              <div>5 ★ <div class="bar"><span id="bar5" style="width:0%"></span></div></div>
+              <div>4 ★ <div class="bar"><span id="bar4" style="width:0%"></span></div></div>
+              <div>3 ★ <div class="bar"><span id="bar3" style="width:0%"></span></div></div>
+              <div>2 ★ <div class="bar"><span id="bar2" style="width:0%"></span></div></div>
+              <div>1 ★ <div class="bar"><span id="bar1" style="width:0%"></span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card rev-form" style="margin-top:12px">
+          <h3>Palikite atsiliepimą</h3>
+          <div class="grid">
+            <label>Vardas<br><input id="revName" placeholder="Vardas" required></label>
+            <label>Įvertinimas<br>
+              <select id="revStars">
+                <option value="5">5 ★ Puiku</option>
+                <option value="4">4 ★ Labai gerai</option>
+                <option value="3">3 ★ Gerai</option>
+                <option value="2">2 ★ Silpnoka</option>
+                <option value="1">1 ★ Blogai</option>
+              </select>
+            </label>
+          </div>
+          <label>Komentaras<br><textarea id="revText" rows="4" placeholder="Parašykite įspūdžius..." required></textarea></label>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+            <button id="saveRev">Siųsti</button>
+            <button id="exportRev" type="button">Eksportuoti JSON</button>
+            <label class="btn" style="cursor:pointer">Importuoti JSON<input id="importRev" type="file" accept="application/json" style="display:none"></label>
+          </div>
+          <p class="muted">Komentarai saugomi naršyklėje (LocalStorage). Naudokite eksportą/importą perkelti tarp įrenginių.</p>
+        </div>
+
+        <div id="revList" class="card" style="margin-top:12px"></div>
+      </div>
+    </section>
+
+    <section id="vietos">
+      <div class="wrap">
+        <h2>Vietos</h2>
+        <div class="grid">
+          <article class="card"><h3>Panemunė – Vilkų g. 20</h3><p class="muted">Pirmadienis – nedirbame • Antradienis–Sekmadienis ~11:30–22:00*</p><p>Tel. <a href="tel:+37060913472">+370 609 13472</a></p><p class="muted">*Laikas gali kisti.</p></article>
+          <article class="card"><h3>Romainiai – Liucijanavos g. 36A</h3><p class="muted">Pirmadienis – nedirbame • Antradienis–Sekmadienis nuo 11:00</p><p>Tel. <a href="tel:+37064825505">+370 648 25505</a></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontaktai">
+      <div class="wrap">
+        <h2>Kontaktai</h2>
+        <div class="grid">
+          <div class="card"><h3>Skambinkite</h3><p><a class="btn" href="tel:+37060913472">Vilkų g. 20</a> <a class="btn" href="tel:+37064825505">Romainiai</a></p></div>
+          <form class="card" action="mailto:info@karavansarai.lt" method="post" enctype="text/plain">
+            <h3>El. pašto užklausa</h3>
+            <label>Vardas<br><input name="vardas" required></label><br><br>
+            <label>Telefonas<br><input name="telefonas"></label><br><br>
+            <label>Žinutė<br><textarea name="zinute" rows="4" required></textarea></label><br><br>
+            <button class="btn" type="submit">Siųsti</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-wrap">
+      <small>© <span id="y"></span> KaravanSarai</small>
+      <small>Vilkų g. 20, Kaunas · Liucijanavos g. 36A, Kaunas</small>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

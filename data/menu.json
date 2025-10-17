@@ -1,0 +1,474 @@
+[
+  {
+    "cat": "Užkandžiai",
+    "title": "Hummus",
+    "desc": "Trinta avinžirnių ir sezamų užtepėlė.",
+    "price": "9.00"
+  },
+  {
+    "cat": "Užkandžiai",
+    "title": "Užkepti čipsai „Lavaš“",
+    "desc": "Su česnakiniu padažu.",
+    "price": "6.00"
+  },
+  {
+    "cat": "Užkandžiai",
+    "title": "Falafeliai",
+    "desc": "Patiekiami su Hummus, marinuotomis daržovėmis ir uzbekų duona Lepioška Kiulčia.",
+    "price": "11.00"
+  },
+  {
+    "cat": "Šašlykai",
+    "title": "Uzbekų ėrienos šašlykai „Tandyr Giusht“",
+    "desc": "Patiekiami su virtais ryžiais ir salotomis.",
+    "price": "19.00 / 200 g"
+  },
+  {
+    "cat": "Šašlykai",
+    "title": "Armėnų kiaulienos sprandinės šašlykas „Hamov“",
+    "price": "13.50"
+  },
+  {
+    "cat": "Šašlykai",
+    "title": "Uzbekų vištienos šlaunelių šašlykas „Tovuk“",
+    "price": "13.50 / 200 g"
+  },
+  {
+    "cat": "Šašlykai",
+    "title": "Vištienos sparneliai",
+    "price": "10.50"
+  },
+  {
+    "cat": "Šašlykai",
+    "title": "Armėniškas Liulia kebabas „Adana“",
+    "price": "13.50 / 200 g"
+  },
+  {
+    "cat": "Šašlykai",
+    "title": "Šefo receptas veganiškas šašlykas",
+    "price": "13.00"
+  },
+  {
+    "cat": "Sriubos",
+    "title": "Šefės Irmos lietuviški šaltibarščiai",
+    "price": "6.00"
+  },
+  {
+    "cat": "Sriubos",
+    "title": "Saldžiariūgštė Uigūrų vištienos ir baltų grybų „Fungu“ sriuba",
+    "price": "7.00"
+  },
+  {
+    "cat": "Sriubos",
+    "title": "Uzbekų sriuba „Mastava“",
+    "price": "7.00"
+  },
+  {
+    "cat": "Sriubos",
+    "title": "Megrelijos Charčio sriuba",
+    "price": "9.50"
+  },
+  {
+    "cat": "Sriubos",
+    "title": "Naminis vištienos sultinys",
+    "price": "3.50"
+  },
+  {
+    "cat": "Troškiniai",
+    "title": "Ėrienos troškinys „Mašchurda“",
+    "desc": "Uigūrų tautos patiekalas su ėriena ir daržovėmis.",
+    "price": "13.50"
+  },
+  {
+    "cat": "Čučvara (koldūnai)",
+    "title": "Virti Čučvara koldūnai su jautiena",
+    "price": "9.00"
+  },
+  {
+    "cat": "Čučvara (koldūnai)",
+    "title": "Skrudinti Čučvara koldūnai su jautiena",
+    "price": "9.00"
+  },
+  {
+    "cat": "Kebabai",
+    "title": "Tandyr Döner Kebab lėkštėje (Shawarma)",
+    "price": "10.50",
+    "note": "Mėsą rinkitės: kiauliena arba vištiena."
+  },
+  {
+    "cat": "Kebabai",
+    "title": "Tandyr Döner Kebab lavaše (Shawarma)",
+    "price": "10.50",
+    "note": "Mėsą rinkitės: kiauliena arba vištiena."
+  },
+  {
+    "cat": "Karaimų kybynai ir Samsa",
+    "title": "Kybymas su ėrienos įdaru",
+    "price": "4.50"
+  },
+  {
+    "cat": "Karaimų kybynai ir Samsa",
+    "title": "Kybymas su jautienos įdaru",
+    "price": "4.00"
+  },
+  {
+    "cat": "Karaimų kybynai ir Samsa",
+    "title": "Kybymas su vištienos krūtinėlės įdaru",
+    "price": "3.50"
+  },
+  {
+    "cat": "Karaimų kybynai ir Samsa",
+    "title": "Kybymas su šilbaravykių įdaru",
+    "price": "3.50"
+  },
+  {
+    "cat": "Karaimų kybynai ir Samsa",
+    "title": "Kybymas su varškės ir špinatų įdaru",
+    "price": "3.50"
+  },
+  {
+    "cat": "Karaimų kybynai ir Samsa",
+    "title": "Uzbekiška tradicinė samsa su jautienos įdaru",
+    "price": "4.50"
+  },
+  {
+    "cat": "Karaimų kybynai ir Samsa",
+    "title": "Raugintas agurkas",
+    "price": "2.00 / 100 g"
+  },
+  {
+    "cat": "Kepsniai",
+    "title": "Armėniškai marinuotos kiaulienos sprandinės kepsnys „Ašot“",
+    "price": "14.50"
+  },
+  {
+    "cat": "Kepsniai",
+    "title": "Vištienos krūtinėlės kepsnys",
+    "price": "13.50"
+  },
+  {
+    "cat": "Kepsniai",
+    "title": "Lašišos filė kepsnys",
+    "price": "14.00"
+  },
+  {
+    "cat": "Plovas",
+    "title": "Šventinis Halal ėrienos plovas „Kourma Palov“",
+    "price": "13.50"
+  },
+  {
+    "cat": "Plovas",
+    "title": "Karališkas ėrienos plovas „Palov Royal“",
+    "price": "17.00"
+  },
+  {
+    "cat": "Manty",
+    "title": "Manty „Manty Bištek“ (jautiena)",
+    "price": "13.50"
+  },
+  {
+    "cat": "Padažai išsinešimui",
+    "title": "Šefo aštrus uzbekiškas padažas „Laza“",
+    "price": "4.50 / 60 g"
+  },
+  {
+    "cat": "Desertai",
+    "title": "Uzbekų gardėsis „Pachlava“",
+    "price": "6.00"
+  },
+  {
+    "cat": "Desertai",
+    "title": "Šokoladinis „Brownie“ su ledais",
+    "price": "6.00"
+  },
+  {
+    "cat": "Desertai",
+    "title": "Obuolių crumble su vaniliniais ledais",
+    "price": "6.00"
+  },
+  {
+    "cat": "Naminiai gėrimai",
+    "title": "Naminė gira 300 ml",
+    "price": "3.00"
+  },
+  {
+    "cat": "Naminiai gėrimai",
+    "title": "Naminė gira 500 ml",
+    "price": "3.50"
+  },
+  {
+    "cat": "Naminiai gėrimai",
+    "title": "„Tarchūn – Taragon“ gėrimas 200 ml",
+    "price": "3.00"
+  },
+  {
+    "cat": "Naminiai gėrimai",
+    "title": "Užbekų vaisių limonadas 200 ml",
+    "price": "3.00"
+  },
+  {
+    "cat": "Naminiai gėrimai",
+    "title": "Užbekų–Kirgizų „Čalap – Airan“ 200 ml",
+    "price": "3.00"
+  },
+  {
+    "cat": "Kava",
+    "title": "Espresso",
+    "price": "2.50"
+  },
+  {
+    "cat": "Kava",
+    "title": "Juoda kava",
+    "price": "3.00"
+  },
+  {
+    "cat": "Kava",
+    "title": "Kava su pienu",
+    "price": "3.50"
+  },
+  {
+    "cat": "Kava",
+    "title": "Kava su likeriu",
+    "price": "4.50"
+  },
+  {
+    "cat": "Kava",
+    "title": "Capuccino (+ šokoladas 0.30)",
+    "price": "3.50"
+  },
+  {
+    "cat": "Kava",
+    "title": "Latte",
+    "price": "3.80"
+  },
+  {
+    "cat": "Kava",
+    "title": "Iced Latte",
+    "price": "3.80"
+  },
+  {
+    "cat": "Kava",
+    "title": "Kakava",
+    "price": "2.80"
+  },
+  {
+    "cat": "Kava",
+    "title": "Matcha Latte (+ naminė karamelė 0.50)",
+    "price": "4.90"
+  },
+  {
+    "cat": "Arbata",
+    "title": "Ajurvedinė rytinė",
+    "price": "3.50"
+  },
+  {
+    "cat": "Arbata",
+    "title": "Ajurvedinė dieninė",
+    "price": "3.50"
+  },
+  {
+    "cat": "Arbata",
+    "title": "Ajurvedinė vakarinė",
+    "price": "3.50"
+  },
+  {
+    "cat": "Arbata",
+    "title": "Pankolių sėklų su juodųjų serbentų",
+    "price": "3.50"
+  },
+  {
+    "cat": "Arbata",
+    "title": "Jazminų arbata",
+    "price": "3.50"
+  },
+  {
+    "cat": "Arbata",
+    "title": "Juoda arbata",
+    "price": "3.50"
+  },
+  {
+    "cat": "Arbata",
+    "title": "Žalia arbata",
+    "price": "3.50"
+  },
+  {
+    "cat": "Arbata",
+    "title": "Žalio imbiero su medumi",
+    "price": "3.50"
+  },
+  {
+    "cat": "Arbata",
+    "title": "Pipirmėčių arbata",
+    "price": "3.50"
+  },
+  {
+    "cat": "Arbata",
+    "title": "Čiobrelių arbata",
+    "price": "3.50"
+  },
+  {
+    "cat": "Arbata",
+    "title": "Vaisinė arbata",
+    "price": "3.50"
+  },
+  {
+    "cat": "Arbata",
+    "title": "„Taškento“ arbatinukas 1.5 L",
+    "price": "7.00"
+  },
+  {
+    "cat": "Arbata",
+    "title": "Arbatinukas 1.5 L",
+    "price": "6.00"
+  },
+  {
+    "cat": "Stiprieji gėrimai",
+    "title": "Degtinė Absolut (40/750 ml)",
+    "price": "4.50 / 54.00"
+  },
+  {
+    "cat": "Stiprieji gėrimai",
+    "title": "Viskis Jack Daniels",
+    "price": "4.90 / 66.00"
+  },
+  {
+    "cat": "Stiprieji gėrimai",
+    "title": "Viskis Jameson",
+    "price": "4.90 / 66.00"
+  },
+  {
+    "cat": "Stiprieji gėrimai",
+    "title": "Viskis Jim Beam",
+    "price": "4.90 / 66.00"
+  },
+  {
+    "cat": "Stiprieji gėrimai",
+    "title": "Brendis Torres 5",
+    "price": "4.50 / 46.00"
+  },
+  {
+    "cat": "Stiprieji gėrimai",
+    "title": "Brendis Torres 10",
+    "price": "4.90 / 49.00"
+  },
+  {
+    "cat": "Stiprieji gėrimai",
+    "title": "Konjakas Maxime Trijol VSOP (40 ml)",
+    "price": "10.00"
+  },
+  {
+    "cat": "Stiprieji gėrimai",
+    "title": "Tekila Sierra Blanco",
+    "price": "4.50 / 49.00"
+  },
+  {
+    "cat": "Stiprieji gėrimai",
+    "title": "Tekila Olmeca Silver",
+    "price": "4.50 / 49.00"
+  },
+  {
+    "cat": "Stiprieji gėrimai",
+    "title": "Romas Bacardi/Negra/Captain Morgan",
+    "price": "4.50 / 49.00"
+  },
+  {
+    "cat": "Stiprieji gėrimai",
+    "title": "Džinas Beefeater/Tanqueray",
+    "price": "4.50 / 42.00"
+  },
+  {
+    "cat": "Stiprieji gėrimai",
+    "title": "Likeris Baileys/Jägermeister",
+    "price": "4.50 / 49.00"
+  },
+  {
+    "cat": "Stiprieji gėrimai",
+    "title": "Vermutas Martini",
+    "price": "4.50 / 39.00"
+  },
+  {
+    "cat": "Vynas",
+    "title": "Raudonas – Cabernet Sauvignon Denis Marchais",
+    "price": "5.50 / 30.00"
+  },
+  {
+    "cat": "Vynas",
+    "title": "Raudonas – sausas (taurė)",
+    "price": "3.00"
+  },
+  {
+    "cat": "Vynas",
+    "title": "Baltas – Viognier Denis Marchais",
+    "price": "5.50 / 30.00"
+  },
+  {
+    "cat": "Vynas",
+    "title": "Baltas – Moselland Riesling Kabinet",
+    "price": "5.50 / 30.00"
+  },
+  {
+    "cat": "Vynas",
+    "title": "Karštas vynas (200 ml)",
+    "price": "4.50"
+  },
+  {
+    "cat": "Vynas",
+    "title": "Putojantis – Porta Leone Prosecco Mini (220 ml)",
+    "price": "4.50"
+  },
+  {
+    "cat": "Vynas",
+    "title": "Putojantis – Porta Leone Prosecco (750 ml)",
+    "price": "35.00"
+  },
+  {
+    "cat": "Pilstomas alus / sidras",
+    "title": "Kauno „Nefiltruotas“",
+    "price": "4.50 / 5.00"
+  },
+  {
+    "cat": "Pilstomas alus / sidras",
+    "title": "Wolfs Engelman Rinktinis",
+    "price": "4.50 / 5.00"
+  },
+  {
+    "cat": "Pilstomas alus / sidras",
+    "title": "Wolfs Engelman Blanc",
+    "price": "4.50 / 5.00"
+  },
+  {
+    "cat": "Pilstomas alus / sidras",
+    "title": "Peroni",
+    "price": "5.00 / 5.50"
+  },
+  {
+    "cat": "Pilstomas alus / sidras",
+    "title": "Budweiser Tamsus (0.5 L)",
+    "price": "5.00"
+  },
+  {
+    "cat": "Pilstomas alus / sidras",
+    "title": "Obuolių sidras „Magners“ (0.33 L)",
+    "price": "4.50"
+  },
+  {
+    "cat": "Mix'ai",
+    "title": "Whiskey Cola",
+    "price": "8.00"
+  },
+  {
+    "cat": "Mix'ai",
+    "title": "Brandy Cola",
+    "price": "8.00"
+  },
+  {
+    "cat": "Mix'ai",
+    "title": "Gin Tonic",
+    "price": "7.00"
+  },
+  {
+    "cat": "Mix'ai",
+    "title": "Vodka Cranberry",
+    "price": "7.00"
+  }
+]
